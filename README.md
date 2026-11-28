@@ -26,6 +26,19 @@ TVDash uses ES5-compatible JavaScript for older stock Android browsers and embed
 
 Browsers without CSS Grid use a simplified layout. Browsers without CSS custom properties use a fixed dark/orange palette instead of customizable colors. JavaScript must be enabled; if browser storage is blocked, changes cannot be saved between visits. Updating the browser or Android System WebView is still recommended where possible.
 
+### Using AFTV Downloader Codes
+
+AFTV.news is a URL shortener often used to create links to downloadable content for Android TV and projector devices.
+
+If you have a valid AFTV Downloader code, you can enter it in the Downloader code box on the TVDash home page to execute it.
+
+To shorten a URL:
+
+1. Visit [AFTV.news](https://aftv.news) on any device.
+2. Enter the URL you want to shorten in the provided field.
+3. Click the 'Shorten' button to generate a code and short link.
+4. You can now use the generated number in the Downloader code box on the TVDash home page.
+
 ### Customization
 
 You can customize TVDash using the Edit Bookmarks menu and the Settings menu accessible via the buttons in the header. Here you can change the search engine, toggle dark mode, and adjust other preferences to suit your needs.
