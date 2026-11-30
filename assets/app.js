@@ -32,6 +32,7 @@
             url: "https://www.startpage.com/sp/search?query=",
         },
         ecosia: { name: "Ecosia", icon: "ecosia-color.svg", url: "https://www.ecosia.org/search?q=" },
+        youtube: { name: "YouTube", icon: "youtube-icon.svg", url: "https://www.youtube.com/results?search_query=" },
     };
     var DATE_FORMATS = {
         "long-day-first": {
