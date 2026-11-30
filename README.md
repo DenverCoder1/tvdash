@@ -58,6 +58,7 @@ You can customize TVDash using the Edit Bookmarks menu and the Settings menu acc
 - **Bing** - Standard web search using Microsoft Bing.
 - **Startpage** - Privacy-focused search engine based in the Netherlands.
 - **Ecosia** - Search engine that plants trees with its ad revenue.
+- **YouTube** - Search for videos on YouTube.
 
 ## Contributing
 

@@ -33,3 +33,21 @@ test("browser compatibility scenarios pass", async ({ page, baseURL }) => {
     await expect(results).toHaveAttribute("data-status", "passed");
     expect(errors).toEqual([]);
 });
+
+test("YouTube search engine submits queries to YouTube", async ({ page }) => {
+    await page.addInitScript(() => {
+        localStorage.setItem("tvHome.settings", JSON.stringify({
+            searchEngines: ["youtube"],
+            searchEngine: "youtube",
+        }));
+    });
+    await page.route(/^https:\/\/www\.youtube\.com\/results\?search_query=/, route =>
+        route.fulfill({ status: 200, contentType: "text/html", body: "<title>YouTube search</title>" }));
+
+    await page.goto("/");
+    await expect(page.locator("#query")).toHaveAttribute("placeholder", "Search YouTube or type a web address");
+    await page.locator("#query").fill("cats and dogs");
+    await page.locator("#searchButton").click();
+
+    await expect(page).toHaveURL("https://www.youtube.com/results?search_query=cats%20and%20dogs");
+});
